@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#090b12">
+  <meta name="description" content="SLAYER — a tiny atmospheric 2D metroidvania adventure.">
+  <title>SLAYER — Into the Hollow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Slayer home">SLAYER<span>.</span></a>
+      <div class="top-meta"><span class="live-dot"></span> THE HOLLOW <span class="meta-divider">/</span> DEMO 01</div>
+      <button id="soundBtn" class="icon-btn" aria-label="Toggle sound" title="Toggle sound">♫ <span id="soundState">ON</span></button>
+    </header>
+    <section class="game-wrap" aria-label="SLAYER game">
+      <div class="canvas-frame">
+        <canvas id="game" width="960" height="540" aria-label="SLAYER game canvas"></canvas>
+        <div class="scanlines"></div>
+        <div id="overlay" class="overlay">
+          <div class="title-mark">S<span>L</span>AYER</div>
+          <p class="eyebrow">A SMALL METROIDVANIA ADVENTURE</p>
+          <h1 id="overlayTitle">THE HOLLOW<br><em>AWAITS.</em></h1>
+          <p id="overlayText" class="overlay-copy">A forgotten place. A silent blade. Find the ancient spark and uncover the way forward.</p>
+          <button id="startBtn" class="start-btn">BEGIN DESCENT <span>↗</span></button>
+          <div class="menu-foot">MOVE <b>A / D</b> &nbsp; JUMP <b>SPACE</b> &nbsp; ATTACK <b>J</b></div>
+        </div>
+        <div class="hud" id="hud">
+          <div class="hud-left">
+            <div class="hud-label">VITALITY</div><div class="hearts" id="hearts">♥ ♥ ♥</div>
+            <div class="hud-label shard-label">RELIC</div><div id="relicStatus" class="relic-status">NOT FOUND</div>
+          </div>
+          <div class="hud-center"><span class="hud-location">THE HOLLOW</span><span id="hint" class="hint"></span></div>
+          <div class="hud-right"><span class="hud-label">DEPTH</span><span id="depth">001</span></div>
+        </div>
+        <div id="toast" class="toast"></div>
+      </div>
+      <div class="underbar">
+        <div><span class="keycap">A</span><span class="keycap">D</span> MOVE <span class="keycap">SPACE</span> JUMP <span class="keycap">SHIFT</span> DASH <span class="keycap">J</span> ATTACK</div>
+        <div class="progress"><span id="progressFill"></span></div>
+        <div class="version">BUILD 0.1.0</div>
+      </div>
+    </section>
+    <footer><span>© 2026 SLAYER</span><span>MADE FOR THE LOST</span><span>ESC — PAUSE</span></footer>
+  </main>
+  <div class="touch-controls" aria-label="Touch controls">
+    <div class="touch-group"><button data-key="a" aria-label="Move left">◀</button><button data-key="d" aria-label="Move right">▶</button></div>
+    <div class="touch-group"><button data-key="j" aria-label="Attack">⚔</button><button data-key=" " aria-label="Jump">▲</button><button data-key="Shift" aria-label="Dash">✦</button></div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
